@@ -1,1 +1,1 @@
-Welcome to the PeaCH wiki!
+PeaCHのアレコレ情報WiKi
